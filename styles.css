@@ -1,0 +1,32 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Manrope,system-ui,sans-serif;color:#f4efff;background:radial-gradient(1000px 600px at 20% 0%,#3b1d5e,transparent),radial-gradient(900px 600px at 90% 20%,#123a5e,transparent),#070512;min-height:100vh;overflow-x:hidden}
+#stars{position:fixed;inset:0;width:100%;height:100%;opacity:.7;pointer-events:none}.aurora{position:fixed;inset:-20%;background:conic-gradient(from 180deg,transparent,#ff7ad955,#7ad9ff44,transparent);filter:blur(70px);animation:spin 24s linear infinite;pointer-events:none}@keyframes spin{to{transform:rotate(360deg)}}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;color:#111;padding:10px;border-radius:10px;z-index:9}
+.nav{position:relative;z-index:2;display:flex;gap:14px;align-items:center;justify-content:space-between;padding:18px clamp(16px,4vw,44px)}
+.logo{color:#fff;text-decoration:none;font-weight:800;letter-spacing:.25em}.logo span{color:#ff9ad5}.badge{font-size:12px;padding:7px 11px;border:1px solid #ffffff33;border-radius:99px;background:#ffffff14;backdrop-filter:blur(10px)}
+.pill,.mood button,.chips button{cursor:pointer;border:1px solid #ffffff2e;background:#ffffff14;color:#fff;border-radius:99px;padding:9px 14px;font:inherit}.pill:hover,.mood button:hover,.chips button:hover{background:#ffffff28}
+main{position:relative;z-index:1;max-width:1180px;margin:auto;padding:0 18px 60px}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:34px;align-items:center;padding:18px 0 34px}
+.holo-wrap{position:relative;display:grid;place-items:center;min-height:560px}
+#holo{width:min(92vw,470px);height:auto;filter:drop-shadow(0 0 34px #7ad9ff88);animation:float 5s ease-in-out infinite}@keyframes float{50%{transform:translateY(-14px)}}
+.rings i{position:absolute;left:50%;top:52%;border:1px solid #7ad9ff55;border-radius:50%;transform:translate(-50%,-50%) rotateX(72deg);animation:pulse 3.6s ease-in-out infinite}.rings i:nth-child(1){width:340px;height:340px}.rings i:nth-child(2){width:430px;height:430px;animation-delay:.7s}.rings i:nth-child(3){width:520px;height:520px;animation-delay:1.4s}@keyframes pulse{50%{opacity:.25;scale:1.05}}
+.scan{position:absolute;inset:8% 12%;background:repeating-linear-gradient(0deg,transparent 0 5px,#7ad9ff14 6px);mix-blend-mode:screen;pointer-events:none}
+.base{position:absolute;bottom:34px;width:280px;height:34px;border-radius:50%;background:radial-gradient(ellipse,#7ad9ffcc,#7ad9ff11 65%,transparent);filter:blur(4px)}
+.holo-label{position:absolute;bottom:0;letter-spacing:.35em;font-size:11px;color:#bfefff}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:#ff9ad5;font-size:12px;font-weight:800}
+h1{font-family:Fraunces,serif;font-size:clamp(52px,8vw,96px);line-height:.92;margin:10px 0}h1 em{color:#ffb3df;font-weight:400}
+.lede{font-size:19px;line-height:1.65;color:#e8e2ff}.honest{padding:14px 16px;border-left:3px solid #ff9ad5;background:#ffffff10;border-radius:12px;line-height:1.55;color:#d9d2ff}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}.btn{cursor:pointer;border:0;border-radius:99px;padding:14px 20px;font:inherit;font-weight:800;background:#ffffff1c;color:#fff;border:1px solid #ffffff2e}.btn.primary{background:linear-gradient(135deg,#ff7ad9,#8b7bff);color:#fff;box-shadow:0 12px 34px #ff7ad955}.btn:hover{transform:translateY(-2px)}
+.mood{display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin:18px 0}.mood span{width:100%;font-weight:800}
+.upload{display:block;margin-top:18px;padding:16px;border:1px dashed #ffffff44;border-radius:18px;background:#ffffff0d;cursor:pointer}.upload input{display:block;margin-top:10px;color:#fff}.upload small{display:block;margin-top:8px;color:#cfc7ff;line-height:1.5}audio{width:100%;margin-top:12px}
+.chat-card{background:#120d2acc;border:1px solid #ffffff24;border-radius:28px;padding:20px;backdrop-filter:blur(18px);box-shadow:0 30px 80px #0008}
+.chat-head{display:flex;align-items:center;gap:12px}.chat-head small{display:block;color:#bfb6ff}.chat-head .pill{margin-left:auto}.dot{width:12px;height:12px;border-radius:50%;background:#6dffb8;box-shadow:0 0 18px #6dffb8}
+.messages{height:340px;overflow:auto;display:flex;flex-direction:column;gap:12px;padding:20px 4px}
+.msg{max-width:82%;padding:13px 16px;border-radius:20px;line-height:1.55;white-space:pre-wrap}.msg.disha{align-self:flex-start;background:#ffffff16;border-bottom-left-radius:6px}.msg.me{align-self:flex-end;background:linear-gradient(135deg,#ff7ad9,#8b7bff);border-bottom-right-radius:6px}.msg small{display:block;opacity:.75;margin-bottom:4px;font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:14px}.composer{display:flex;gap:10px}.composer input{flex:1;min-width:0;border-radius:99px;border:1px solid #ffffff2e;background:#070512;color:#fff;padding:14px 18px;font:inherit}.icon{cursor:pointer;border-radius:50%;width:50px;border:1px solid #ffffff2e;background:#ffffff14;font-size:19px}.icon.listening{background:#ff7ad9;animation:pulse 1s infinite}.fine{color:#aaa2d8;font-size:13px;line-height:1.55}
+.cuddle{position:fixed;inset:0;z-index:10;display:grid;place-items:center;background:#070512d9;backdrop-filter:blur(14px);padding:20px}.cuddle[hidden]{display:none}.cuddle-inner{text-align:center;max-width:520px}.hug{font-size:92px;animation:hug 2.6s ease-in-out infinite}@keyframes hug{50%{transform:scale(1.12) rotate(-3deg)}}.cuddle h2{font-family:Fraunces,serif;font-size:52px;margin:8px}.cuddle p{font-size:19px;line-height:1.65;color:#e8e2ff}
+.breath{width:150px;height:150px;margin:26px auto;border-radius:50%;background:radial-gradient(circle,#ffb3df,#8b7bff55,transparent);animation:breath 8s ease-in-out infinite}@keyframes breath{0%,100%{transform:scale(.72);opacity:.65}50%{transform:scale(1.18);opacity:1}}
+:focus-visible{outline:3px solid #7ad9ff;outline-offset:3px}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.holo-wrap{min-height:470px}.badge{display:none}.msg{max-width:92%}.composer .send{padding:14px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+.voice-box{display:flex;flex-direction:column;gap:.5rem;margin:1rem 0}.voice-box small{opacity:.75}

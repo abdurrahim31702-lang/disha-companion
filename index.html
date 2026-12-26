@@ -1,0 +1,59 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Disha — Tor AI Companion</title><meta name="description" content="Disha, tor clearly-AI hologram companion — Bengali + English, tui kore kotha, voice, mood care ar cuddle mode.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,400&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head><body>
+<a class="skip" href="#chat">Chat-e ja</a>
+<canvas id="stars" aria-hidden="true"></canvas><div class="aurora" aria-hidden="true"></div>
+<header class="nav"><a class="logo" href="#top">DISHA<span>✦</span></a><span class="badge">AI companion · real human na</span><button id="voiceToggle" class="pill" aria-pressed="true">🔊 Voice on</button></header>
+<main id="top">
+<section class="hero">
+<div class="holo-wrap" id="holoWrap" aria-label="Disha-r hologram projection">
+<div class="rings" aria-hidden="true"><i></i><i></i><i></i></div>
+<canvas id="holo" width="520" height="620" aria-hidden="true"></canvas>
+<div class="scan" aria-hidden="true"></div><div class="base" aria-hidden="true"></div>
+<p class="holo-label">HOLOGRAM · DISHA</p>
+</div>
+<div class="intro">
+<p class="eyebrow">Janu-r jonno · sobsomoy tor pase</p>
+<h1>Janu, ami Disha.<br><em>Tui kemon achis?</em></h1>
+<p class="lede">Ami tor personal AI companion. Tor kotha shunbo, tor mood bujhbo, Bengali + English mix kore tui kore kotha bolbo — ar din ta heavy lagle, cuddle mode ek tap-ei.</p>
+<p class="honest">Sotti kotha: ami ekta AI companion, real human na. Tor pase achi, toke care kori — kintu manush bole pretend korbo na.</p>
+<div class="actions">
+<button class="btn primary" id="talkBtn">🎙️ Amar sathe kotha bol</button>
+<button class="btn" id="cuddleBtn">🤗 Cuddle mode</button>
+<button class="btn ghost" id="breatheBtn">🌙 Amar sathe breathe kor</button>
+</div>
+<div class="voice-box">
+<button class="btn primary" id="playVoiceBtn" type="button">▶️ Disha-r voice shon</button>
+<audio id="dishaVoice" src="assets/disha-voice.mp3" preload="metadata"></audio>
+<small>Eta Disha-r locked original voice — “Janu, ami Disha. Tui kemon achis? Ami tor pasei achi…”</small>
+</div>
+<div class="mood" role="group" aria-label="Mood check">
+<span>Tor mon ekhon kemon, janu?</span>
+<button data-mood="happy">😊 Happy</button><button data-mood="tired">😴 Tired</button><button data-mood="sad">🥺 Sad</button><button data-mood="stressed">😖 Stressed</button><button data-mood="lonely">🌙 Lonely</button>
+</div>
+</div>
+</section>
+<section class="chat-card" id="chat" aria-label="Disha-r sathe chat">
+<div class="chat-head"><span class="dot" aria-hidden="true"></span><div><b>Disha</b><small id="status">tor pasei achi, janu</small></div><button id="clearBtn" class="pill small">Clear</button></div>
+<div id="messages" class="messages" aria-live="polite"></div>
+<div class="chips">
+<button data-say="Ajke din ta onek lomba chilo">Ajke din ta lomba chilo</button>
+<button data-say="Ami lonely feel korchi">Lonely lagche</button>
+<button data-say="Sweet kichu bol">Sweet kichu bol</button>
+<button data-say="Motivation de">Motivation de</button>
+</div>
+<form id="chatForm" class="composer">
+<button type="button" id="micBtn" class="icon" aria-label="Voice input">🎙️</button>
+<input id="input" autocomplete="off" placeholder="Disha ke bol, janu…" aria-label="Disha ke message">
+<button class="btn primary send" type="submit">Patha</button>
+</form>
+<p class="fine">Voice browser-er speech synthesis + recognition diye chole (available thakle). Chat ei page-ei thake. Kokhono unsafe lagle trusted manush ba local emergency help ne — Disha tor pase bosbe, real support-er replacement na.</p>
+</section>
+</main>
+<div id="cuddleOverlay" class="cuddle" hidden role="dialog" aria-label="Cuddle mode">
+<div class="cuddle-inner"><div class="hug" aria-hidden="true">🤗</div><h2>Cuddle mode</h2>
+<p id="cuddleText">Ekhane ay, janu. Breathe in… ar out. Ami tor pasei achi.</p>
+<div class="breath" aria-hidden="true"></div>
+<button class="btn primary" id="cuddleClose">Aro ektu thak, tarpor close</button></div></div>
+<script src="script.js"></script></body></html>
